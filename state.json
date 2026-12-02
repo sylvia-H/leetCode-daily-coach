@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 122,
-      "lastPushAt": "2026-12-01T10:42:41.874Z",
+      "currentSessionIndex": 123,
+      "lastPushAt": "2026-12-02T17:22:09.439Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -71,10 +71,6 @@
         "sliding-window-longest-substring-no-repeat"
       ],
       "history": [
-        {
-          "sessionIndex": 92,
-          "pushedAt": "2026-11-02T01:27:15.216Z"
-        },
         {
           "sessionIndex": 93,
           "pushedAt": "2026-11-03T03:26:07.946Z",
@@ -205,12 +201,16 @@
           "sessionIndex": 121,
           "pushedAt": "2026-12-01T10:42:41.874Z",
           "conceptId": "sliding-window-longest-substring-no-repeat"
+        },
+        {
+          "sessionIndex": 122,
+          "pushedAt": "2026-12-02T17:22:09.439Z"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 122,
-      "lastPushAt": "2026-12-01T10:42:42.083Z",
+      "currentSessionIndex": 123,
+      "lastPushAt": "2026-12-02T17:22:09.671Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -294,14 +294,10 @@
         "stack-sum-of-subarray-minimums",
         "stack-maximal-rectangle-foundation",
         "queue-core-concept-introduction",
-        "queue-array-implementation"
+        "queue-array-implementation",
+        "queue-linked-list-implementation"
       ],
       "history": [
-        {
-          "sessionIndex": 92,
-          "pushedAt": "2026-11-02T01:27:15.352Z",
-          "conceptId": "sliding-window-variable-size-contraction"
-        },
         {
           "sessionIndex": 93,
           "pushedAt": "2026-11-03T03:26:08.189Z"
@@ -436,12 +432,17 @@
           "sessionIndex": 121,
           "pushedAt": "2026-12-01T10:42:42.083Z",
           "conceptId": "queue-array-implementation"
+        },
+        {
+          "sessionIndex": 122,
+          "pushedAt": "2026-12-02T17:22:09.671Z",
+          "conceptId": "queue-linked-list-implementation"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 122,
-      "lastPushAt": "2026-12-01T10:42:42.183Z",
+      "currentSessionIndex": 123,
+      "lastPushAt": "2026-12-02T17:22:09.913Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -527,14 +528,10 @@
         "queue-core-concept-introduction",
         "queue-array-implementation",
         "queue-linked-list-implementation",
-        "queue-circular-buffer"
+        "queue-circular-buffer",
+        "queue-using-stacks"
       ],
       "history": [
-        {
-          "sessionIndex": 92,
-          "pushedAt": "2026-11-02T01:27:15.489Z",
-          "conceptId": "sliding-window-max-consecutive-ones"
-        },
         {
           "sessionIndex": 93,
           "pushedAt": "2026-11-03T03:26:08.358Z",
@@ -669,6 +666,11 @@
           "sessionIndex": 121,
           "pushedAt": "2026-12-01T10:42:42.183Z",
           "conceptId": "queue-circular-buffer"
+        },
+        {
+          "sessionIndex": 122,
+          "pushedAt": "2026-12-02T17:22:09.913Z",
+          "conceptId": "queue-using-stacks"
         }
       ]
     }
