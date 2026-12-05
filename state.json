@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 124,
-      "lastPushAt": "2026-12-03T21:27:27.447Z",
+      "currentSessionIndex": 125,
+      "lastPushAt": "2026-12-05T03:33:11.042Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -72,10 +72,6 @@
         "sliding-window-max-consecutive-ones"
       ],
       "history": [
-        {
-          "sessionIndex": 94,
-          "pushedAt": "2026-11-04T02:09:45.130Z"
-        },
         {
           "sessionIndex": 95,
           "pushedAt": "2026-11-05T02:16:40.793Z"
@@ -206,12 +202,16 @@
           "sessionIndex": 123,
           "pushedAt": "2026-12-03T21:27:27.447Z",
           "conceptId": "sliding-window-max-consecutive-ones"
+        },
+        {
+          "sessionIndex": 124,
+          "pushedAt": "2026-12-05T03:33:11.042Z"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 124,
-      "lastPushAt": "2026-12-03T21:27:27.650Z",
+      "currentSessionIndex": 125,
+      "lastPushAt": "2026-12-05T03:33:11.364Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -299,10 +299,6 @@
         "queue-linked-list-implementation"
       ],
       "history": [
-        {
-          "sessionIndex": 94,
-          "pushedAt": "2026-11-04T02:09:45.387Z"
-        },
         {
           "sessionIndex": 95,
           "pushedAt": "2026-11-05T02:16:41.004Z",
@@ -438,12 +434,16 @@
         {
           "sessionIndex": 123,
           "pushedAt": "2026-12-03T21:27:27.650Z"
+        },
+        {
+          "sessionIndex": 124,
+          "pushedAt": "2026-12-05T03:33:11.364Z"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 124,
-      "lastPushAt": "2026-12-03T21:27:27.910Z",
+      "currentSessionIndex": 125,
+      "lastPushAt": "2026-12-05T03:33:11.609Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -531,14 +531,10 @@
         "queue-linked-list-implementation",
         "queue-circular-buffer",
         "queue-using-stacks",
-        "stack-using-queues"
+        "stack-using-queues",
+        "queue-bfs-level-order-traversal"
       ],
       "history": [
-        {
-          "sessionIndex": 94,
-          "pushedAt": "2026-11-04T02:09:45.820Z",
-          "conceptId": "sliding-window-permutation-in-string"
-        },
         {
           "sessionIndex": 95,
           "pushedAt": "2026-11-05T02:16:41.163Z"
@@ -673,6 +669,11 @@
           "sessionIndex": 123,
           "pushedAt": "2026-12-03T21:27:27.910Z",
           "conceptId": "stack-using-queues"
+        },
+        {
+          "sessionIndex": 124,
+          "pushedAt": "2026-12-05T03:33:11.609Z",
+          "conceptId": "queue-bfs-level-order-traversal"
         }
       ]
     }
