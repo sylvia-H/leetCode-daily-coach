@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 130,
-      "lastPushAt": "2026-12-10T10:18:09.480Z",
+      "currentSessionIndex": 131,
+      "lastPushAt": "2026-12-11T11:30:20.780Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -75,10 +75,6 @@
         "sliding-window-find-all-anagrams"
       ],
       "history": [
-        {
-          "sessionIndex": 100,
-          "pushedAt": "2026-11-10T04:03:12.022Z"
-        },
         {
           "sessionIndex": 101,
           "pushedAt": "2026-11-11T01:51:03.271Z"
@@ -209,12 +205,16 @@
           "sessionIndex": 129,
           "pushedAt": "2026-12-10T10:18:09.480Z",
           "conceptId": "sliding-window-find-all-anagrams"
+        },
+        {
+          "sessionIndex": 130,
+          "pushedAt": "2026-12-11T11:30:20.780Z"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 130,
-      "lastPushAt": "2026-12-10T10:18:09.744Z",
+      "currentSessionIndex": 131,
+      "lastPushAt": "2026-12-11T11:30:21.038Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -306,10 +306,6 @@
         "queue-bfs-level-order-traversal"
       ],
       "history": [
-        {
-          "sessionIndex": 100,
-          "pushedAt": "2026-11-10T04:03:12.193Z"
-        },
         {
           "sessionIndex": 101,
           "pushedAt": "2026-11-11T01:51:03.438Z",
@@ -445,12 +441,16 @@
         {
           "sessionIndex": 129,
           "pushedAt": "2026-12-10T10:18:09.744Z"
+        },
+        {
+          "sessionIndex": 130,
+          "pushedAt": "2026-12-11T11:30:21.038Z"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 130,
-      "lastPushAt": "2026-12-10T10:18:10.959Z",
+      "currentSessionIndex": 131,
+      "lastPushAt": "2026-12-11T11:30:21.900Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -542,14 +542,10 @@
         "queue-bfs-level-order-traversal",
         "queue-shortest-path-unweighted",
         "queue-matrix-multi-source-bfs",
-        "queue-sliding-window-maximum"
+        "queue-sliding-window-maximum",
+        "linked-list-node-memory-model"
       ],
       "history": [
-        {
-          "sessionIndex": 100,
-          "pushedAt": "2026-11-10T04:03:12.358Z",
-          "conceptId": "stack-array-implementation"
-        },
         {
           "sessionIndex": 101,
           "pushedAt": "2026-11-11T01:51:03.583Z"
@@ -684,6 +680,11 @@
           "sessionIndex": 129,
           "pushedAt": "2026-12-10T10:18:10.959Z",
           "conceptId": "queue-sliding-window-maximum"
+        },
+        {
+          "sessionIndex": 130,
+          "pushedAt": "2026-12-11T11:30:21.900Z",
+          "conceptId": "linked-list-node-memory-model"
         }
       ]
     }
