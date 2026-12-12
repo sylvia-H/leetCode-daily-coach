@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 131,
-      "lastPushAt": "2026-12-11T11:30:20.780Z",
+      "currentSessionIndex": 132,
+      "lastPushAt": "2026-12-12T11:48:04.753Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -75,10 +75,6 @@
         "sliding-window-find-all-anagrams"
       ],
       "history": [
-        {
-          "sessionIndex": 101,
-          "pushedAt": "2026-11-11T01:51:03.271Z"
-        },
         {
           "sessionIndex": 102,
           "pushedAt": "2026-11-12T02:51:24.766Z",
@@ -209,12 +205,16 @@
         {
           "sessionIndex": 130,
           "pushedAt": "2026-12-11T11:30:20.780Z"
+        },
+        {
+          "sessionIndex": 131,
+          "pushedAt": "2026-12-12T11:48:04.753Z"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 131,
-      "lastPushAt": "2026-12-11T11:30:21.038Z",
+      "currentSessionIndex": 132,
+      "lastPushAt": "2026-12-12T11:48:04.947Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -303,14 +303,10 @@
         "queue-circular-buffer",
         "queue-using-stacks",
         "stack-using-queues",
-        "queue-bfs-level-order-traversal"
+        "queue-bfs-level-order-traversal",
+        "queue-shortest-path-unweighted"
       ],
       "history": [
-        {
-          "sessionIndex": 101,
-          "pushedAt": "2026-11-11T01:51:03.438Z",
-          "conceptId": "sliding-window-find-all-anagrams"
-        },
         {
           "sessionIndex": 102,
           "pushedAt": "2026-11-12T02:51:24.896Z",
@@ -445,12 +441,17 @@
         {
           "sessionIndex": 130,
           "pushedAt": "2026-12-11T11:30:21.038Z"
+        },
+        {
+          "sessionIndex": 131,
+          "pushedAt": "2026-12-12T11:48:04.947Z",
+          "conceptId": "queue-shortest-path-unweighted"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 131,
-      "lastPushAt": "2026-12-11T11:30:21.900Z",
+      "currentSessionIndex": 132,
+      "lastPushAt": "2026-12-12T11:48:05.118Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -546,10 +547,6 @@
         "linked-list-node-memory-model"
       ],
       "history": [
-        {
-          "sessionIndex": 101,
-          "pushedAt": "2026-11-11T01:51:03.583Z"
-        },
         {
           "sessionIndex": 102,
           "pushedAt": "2026-11-12T02:51:25.089Z"
@@ -685,6 +682,10 @@
           "sessionIndex": 130,
           "pushedAt": "2026-12-11T11:30:21.900Z",
           "conceptId": "linked-list-node-memory-model"
+        },
+        {
+          "sessionIndex": 131,
+          "pushedAt": "2026-12-12T11:48:05.118Z"
         }
       ]
     }
