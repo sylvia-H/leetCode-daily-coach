@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 136,
-      "lastPushAt": "2026-12-15T16:12:23.040Z",
+      "currentSessionIndex": 137,
+      "lastPushAt": "2026-12-17T02:14:32.069Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -78,10 +78,6 @@
         "stack-array-implementation"
       ],
       "history": [
-        {
-          "sessionIndex": 106,
-          "pushedAt": "2026-11-16T01:52:15.043Z"
-        },
         {
           "sessionIndex": 107,
           "pushedAt": "2026-11-17T04:25:22.441Z"
@@ -212,12 +208,16 @@
         {
           "sessionIndex": 135,
           "pushedAt": "2026-12-15T16:12:23.040Z"
+        },
+        {
+          "sessionIndex": 136,
+          "pushedAt": "2026-12-17T02:14:32.069Z"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 136,
-      "lastPushAt": "2026-12-15T16:12:23.255Z",
+      "currentSessionIndex": 137,
+      "lastPushAt": "2026-12-17T02:14:32.282Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -313,10 +313,6 @@
         "linked-list-node-memory-model"
       ],
       "history": [
-        {
-          "sessionIndex": 106,
-          "pushedAt": "2026-11-16T01:52:15.355Z"
-        },
         {
           "sessionIndex": 107,
           "pushedAt": "2026-11-17T04:25:22.737Z",
@@ -452,12 +448,16 @@
         {
           "sessionIndex": 135,
           "pushedAt": "2026-12-15T16:12:23.255Z"
+        },
+        {
+          "sessionIndex": 136,
+          "pushedAt": "2026-12-17T02:14:32.282Z"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 136,
-      "lastPushAt": "2026-12-15T16:12:23.485Z",
+      "currentSessionIndex": 137,
+      "lastPushAt": "2026-12-17T02:14:32.527Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -553,14 +553,10 @@
         "linked-list-node-memory-model",
         "linked-list-traversal-basics",
         "linked-list-insertion-head-tail",
-        "linked-list-deletion-by-value-or-index"
+        "linked-list-deletion-by-value-or-index",
+        "linked-list-dummy-head-pattern"
       ],
       "history": [
-        {
-          "sessionIndex": 106,
-          "pushedAt": "2026-11-16T01:52:15.578Z",
-          "conceptId": "stack-remove-adjacent-duplicates"
-        },
         {
           "sessionIndex": 107,
           "pushedAt": "2026-11-17T04:25:22.989Z"
@@ -695,6 +691,11 @@
           "sessionIndex": 135,
           "pushedAt": "2026-12-15T16:12:23.485Z",
           "conceptId": "linked-list-deletion-by-value-or-index"
+        },
+        {
+          "sessionIndex": 136,
+          "pushedAt": "2026-12-17T02:14:32.527Z",
+          "conceptId": "linked-list-dummy-head-pattern"
         }
       ]
     }
