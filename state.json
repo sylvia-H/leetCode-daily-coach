@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 142,
-      "lastPushAt": "2026-12-22T03:14:52.829Z",
+      "currentSessionIndex": 143,
+      "lastPushAt": "2026-12-23T02:08:18.255Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -81,10 +81,6 @@
         "stack-evaluate-reverse-polish-notation"
       ],
       "history": [
-        {
-          "sessionIndex": 112,
-          "pushedAt": "2026-11-22T02:05:25.314Z"
-        },
         {
           "sessionIndex": 113,
           "pushedAt": "2026-11-23T02:32:10.802Z"
@@ -215,12 +211,16 @@
         {
           "sessionIndex": 141,
           "pushedAt": "2026-12-22T03:14:52.829Z"
+        },
+        {
+          "sessionIndex": 142,
+          "pushedAt": "2026-12-23T02:08:18.255Z"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 142,
-      "lastPushAt": "2026-12-22T03:14:53.101Z",
+      "currentSessionIndex": 143,
+      "lastPushAt": "2026-12-23T02:08:18.492Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -320,10 +320,6 @@
         "linked-list-dummy-head-pattern"
       ],
       "history": [
-        {
-          "sessionIndex": 112,
-          "pushedAt": "2026-11-22T02:05:25.507Z"
-        },
         {
           "sessionIndex": 113,
           "pushedAt": "2026-11-23T02:32:11.017Z",
@@ -459,12 +455,16 @@
         {
           "sessionIndex": 141,
           "pushedAt": "2026-12-22T03:14:53.101Z"
+        },
+        {
+          "sessionIndex": 142,
+          "pushedAt": "2026-12-23T02:08:18.492Z"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 142,
-      "lastPushAt": "2026-12-22T03:14:53.349Z",
+      "currentSessionIndex": 143,
+      "lastPushAt": "2026-12-23T02:08:19.049Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -564,14 +564,10 @@
         "linked-list-dummy-head-pattern",
         "linked-list-two-pointers-slow-fast",
         "linked-list-cycle-detection-floyd",
-        "linked-list-cycle-start-node"
+        "linked-list-cycle-start-node",
+        "linked-list-reversal-iterative"
       ],
       "history": [
-        {
-          "sessionIndex": 112,
-          "pushedAt": "2026-11-22T02:05:25.649Z",
-          "conceptId": "stack-sum-of-subarray-minimums"
-        },
         {
           "sessionIndex": 113,
           "pushedAt": "2026-11-23T02:32:11.195Z"
@@ -706,6 +702,11 @@
           "sessionIndex": 141,
           "pushedAt": "2026-12-22T03:14:53.349Z",
           "conceptId": "linked-list-cycle-start-node"
+        },
+        {
+          "sessionIndex": 142,
+          "pushedAt": "2026-12-23T02:08:19.049Z",
+          "conceptId": "linked-list-reversal-iterative"
         }
       ]
     }
