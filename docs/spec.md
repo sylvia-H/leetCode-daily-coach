@@ -1590,7 +1590,7 @@ jobs:
       - uses: actions/checkout@v7 # state 分支：僅 state.json
         with: { ref: state, path: .state }
       - uses: actions/setup-node@v7
-        with: { node-version: "26", package-manager-cache: false } # 高權限 job 不用 npm 快取
+        with: { node-version: "^26.15.1", check-latest: true, package-manager-cache: false } # 高權限 job 不用 npm 快取
       - run: npm ci
       - run: npm run build
       - run: node dist/main.js
