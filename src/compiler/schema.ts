@@ -50,7 +50,8 @@ const CONCEPT_FIELD_RULE: Record<string, ViolationRule> = {
 };
 
 function isMissing(issue: z.ZodIssue): boolean {
-  return issue.code === z.ZodIssueCode.invalid_type && issue.received === "undefined";
+  // zod 4 沒有 `received`：以 `input`（需 safeParse 帶 reportInput）判斷缺失；缺失的 enum 欄位回報為 invalid_value。
+  return (issue.code === "invalid_type" || issue.code === "invalid_value") && issue.input === undefined;
 }
 
 function conceptRule(issue: z.ZodIssue): ViolationRule {
@@ -65,7 +66,7 @@ export interface ParsedConcept {
 }
 
 export function parseConceptFrontmatter(raw: unknown, subject: string): ParsedConcept {
-  const result = conceptFrontmatterSchema.safeParse(raw);
+  const result = conceptFrontmatterSchema.safeParse(raw, { reportInput: true });
   if (result.success) return { frontmatter: result.data, violations: [] };
 
   const violations: Violation[] = result.error.issues.map((issue) => {
@@ -166,7 +167,7 @@ function moduleIssueRule(issue: z.ZodIssue): { rule: ViolationRule; field?: stri
   if (path[0] === "version") return { rule: "schema-type" };
   const last = String(path[path.length - 1] ?? "");
   if (last === "id") {
-    return { rule: issue.code === z.ZodIssueCode.invalid_string ? "schema-id-format" : "skeleton-shape" };
+    return { rule: issue.code === "invalid_format" ? "schema-id-format" : "skeleton-shape" };
   }
   // title / level / topics 及其餘結構問題皆屬骨架結構錯誤
   return { rule: "skeleton-shape" };

@@ -50,13 +50,16 @@ function classifyZodIssue(issue: z.ZodIssue): { rule: ProblemViolationRule; fiel
     return { rule: "schema-type", field: issue.keys.join(",") };
   }
   const field = issue.path.length > 0 ? issue.path.join(".") : undefined;
-  if (issue.code === "invalid_type" && issue.received === "undefined") {
+  // 缺失欄位：zod 4 以 `input`（需 safeParse 帶 reportInput）判斷；缺失的 enum 欄位回報為 invalid_value。
+  if ((issue.code === "invalid_type" || issue.code === "invalid_value") && issue.input === undefined) {
     return { rule: "schema-missing-field", field };
   }
-  if (field === "difficulty" && issue.code === "invalid_enum_value") {
+  // *-range 只用於「字串但不在列舉內」；非字串型別維持 schema-type。
+  const badEnumString = issue.code === "invalid_value" && typeof issue.input === "string";
+  if (field === "difficulty" && badEnumString) {
     return { rule: "difficulty-range", field };
   }
-  if (field === "review_priority" && issue.code === "invalid_enum_value") {
+  if (field === "review_priority" && badEnumString) {
     return { rule: "review-priority-range", field };
   }
   if (field === "patterns" && issue.code === "too_small") {
@@ -67,7 +70,7 @@ function classifyZodIssue(issue: z.ZodIssue): { rule: ProblemViolationRule; fiel
 
 /** 逐題驗證：zod 形狀通過後，再檢查 key==id 一致性（FR-003）。 */
 function validateEntry(key: string, raw: unknown): { meta?: ProblemMeta; violations: ProblemViolation[] } {
-  const result = ProblemMetaSchema.safeParse(raw);
+  const result = ProblemMetaSchema.safeParse(raw, { reportInput: true });
   if (!result.success) {
     const violations = result.error.issues.map((issue) => {
       const { rule, field } = classifyZodIssue(issue);
