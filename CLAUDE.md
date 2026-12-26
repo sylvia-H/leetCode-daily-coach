@@ -194,7 +194,9 @@ Overlay 疊加不取代、Renderer 純函式性與 Discord 限制（含 6,000 �
   merge commit。**MUST NOT** fast-forward（不可 `--ff-only`，也不可讓預設行為變成 ff）。
 - **理由**：ff 會把 Feature 的 commit 平鋪進 `develop`、失去「這批改動屬於同一 Feature」的收尾點；
   `--no-ff` 讓 `git log --oneline --graph` 與 `git log develop --merges` 能數清楚每次 Feature 完成點。
-- 若 git 判定為 ff 而未產生 merge commit，MUST 改用 `git merge --no-ff --no-edit` 確保產生非空 merge
-  commit。**merge commit 訊息**掛 Feature 編號與名稱，例：`merge(001-walking-skeleton): 併入 F1 垂直切片`。
-- 執行步驟：`git checkout develop` → `git merge --no-ff <feature-branch>` → `git push origin develop`。
+- 若 git 判定為 ff 而未產生 merge commit，MUST 確認後手動補一個 merge commit（訊息同下）。
+- **merge commit 訊息與 tag**：照使用者層級 CLAUDE.md「分支、合併與 tag」（2026-10-18 起）：合併標題 `merge: <分支名稱>：<一句話>`、
+  內文條列；tag 用 annotated、名稱 `X.Y.Z` 不帶 `v`、內文條列。本專案內文的編號來源：Feature 編號（`001`…）與 spec 章節（§4-4 等）。
+  之前單行的 `merge(001-walking-skeleton): 併入 F1 垂直切片` 與既有的 `v1.x.x` tag 不回頭改。
+- 執行步驟：`git checkout develop` → `git merge --no-ff -F <訊息檔> <feature-branch>` → `git push origin develop`。
 - **merge 後的 push 屬影響共享狀態的操作**：先確認再 push（除非使用者已明確授權）。
