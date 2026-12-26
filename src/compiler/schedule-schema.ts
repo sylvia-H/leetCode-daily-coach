@@ -31,7 +31,8 @@ function classifyIssue(issue: z.ZodIssue): { rule: ScheduleViolationRule; field?
     return { rule: "schema-type", field: issue.keys.join(",") };
   }
   const field = issue.path.length > 0 ? issue.path.join(".") : undefined;
-  if (issue.code === "invalid_type" && issue.received === "undefined") {
+  // 缺失欄位：zod 4 以 `input`（需 safeParse 帶 reportInput）判斷；缺失的 enum 欄位回報為 invalid_value。
+  if ((issue.code === "invalid_type" || issue.code === "invalid_value") && issue.input === undefined) {
     return { rule: "schema-missing-field", field };
   }
   if (issue.code === "custom") {
@@ -162,7 +163,7 @@ export function parseTrackParamsFile(raw: unknown, modules: ModuleRangeInput[]):
   const moduleIds = new Set(modules.map((m) => m.id));
   const maxModuleLevel = modules.reduce((max, m) => Math.max(max, m.level), 0);
   const schema = makeTrackParamsFileSchema(moduleIds, maxModuleLevel);
-  const result = schema.safeParse(raw);
+  const result = schema.safeParse(raw, { reportInput: true });
   if (result.success) return { file: result.data as TrackParamsFile, violations: [] };
 
   const violations: ScheduleViolation[] = result.error.issues.map((issue) => {
@@ -216,7 +217,7 @@ export interface ParsedTrackOverlay {
 /** 純函式：解析 overlays/{track}.json；expectedTrack 為檔名對應的 Track，用於偵測 track 欄位不符。 */
 export function parseTrackOverlay(raw: unknown, expectedTrack: Track): ParsedTrackOverlay {
   const schema = makeTrackOverlaySchema(expectedTrack);
-  const result = schema.safeParse(raw);
+  const result = schema.safeParse(raw, { reportInput: true });
   if (result.success) return { overlay: result.data as TrackOverlay, violations: [] };
 
   const violations: ScheduleViolation[] = result.error.issues.map((issue) => {
@@ -296,7 +297,7 @@ export interface ParsedTrackSchedule {
 /** 純函式：解析 schedules/{track}.json；expectedTrack 為檔名對應的 Track，用於偵測 track 欄位不符。 */
 export function parseTrackSchedule(raw: unknown, expectedTrack: Track): ParsedTrackSchedule {
   const schema = makeTrackScheduleSchema(expectedTrack);
-  const result = schema.safeParse(raw);
+  const result = schema.safeParse(raw, { reportInput: true });
   if (result.success) return { schedule: result.data as TrackSchedule, violations: [] };
 
   const violations: ScheduleViolation[] = result.error.issues.map((issue) => {

@@ -1590,7 +1590,7 @@ jobs:
       - uses: actions/checkout@v7 # state 分支：僅 state.json
         with: { ref: state, path: .state }
       - uses: actions/setup-node@v7
-        with: { node-version: "24", package-manager-cache: false } # 高權限 job 不用 npm 快取
+        with: { node-version: "^26.15.1", check-latest: true, package-manager-cache: false } # 高權限 job 不用 npm 快取
       - run: npm ci
       - run: npm run build
       - run: node dist/main.js
@@ -1710,7 +1710,7 @@ MUST 有單元測試：
 - **測試**：`vitest`；Python 程式碼實測用 `python` / `pytest`（僅 CI Gate）。
 - **LLM SDK**：`@google/genai`——**只允許出現在 `scripts/` 的依賴路徑**，`src/` MUST NOT import。
   模型 MUST 為 `gemini-3.5-flash-lite`（見 §20.4，經實測為唯一符合免費層資格的型號）。
-- **執行環境**：GitHub Actions（Node 24）；狀態 `state` 分支的 `state.json`。
+- **執行環境**：GitHub Actions（Node 26）；狀態 `state` 分支的 `state.json`。
 
 ### 22.4 專案規模評估
 
