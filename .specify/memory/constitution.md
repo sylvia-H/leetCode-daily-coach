@@ -55,6 +55,16 @@ Sync Impact Report
 - Follow-up TODOs: F12 結束後於 specs/012-content-regeneration/ 留存批次紀錄；
   產線恢復全自動，本例外 MUST NOT 常態化。
 
+[1.2.1] 執行環境 Node 24 → 26
+- Version change: 1.2.0 -> 1.2.1
+- Rationale: PATCH——非新原則、不改任何核心原則，僅將「技術與資源約束」執行環境條款的
+  Node 版本由 24 更新為 26，與 workflow、`.nvmrc`、`package.json` engines 一致。
+  docs/spec.md §22.3 與 CLAUDE.md 同步更新。
+- Modified sections: 技術與資源約束（執行環境條款）。
+- Added/Removed sections: 無。
+- Templates status: 無需更新（無樣板相依此條款）。
+- Follow-up TODOs: 無。
+
 -->
 
 # LeetCode Daily Coach (Ascent) Constitution
@@ -206,7 +216,7 @@ spec §20.3 Stage 1）。大綱凍結後，Skeleton、全文、課表 MUST 全�
 - **LLM SDK**：`@google/genai`，只允許出現在 `scripts/` 依賴路徑，僅 build-time。模型 MUST 為
   `gemini-3.5-flash-lite`（經實測，目前僅此型號符合 Gemini 免費層資格；其餘 Flash 系型號
   MUST NOT 使用）。
-- **執行環境**：GitHub Actions（Node 24）；狀態為 `state` 分支的 `state.json`，
+- **執行環境**：GitHub Actions（Node 26）；狀態為 `state` 分支的 `state.json`，
   只經 `StateStore` 讀寫，MUST NOT 另建平行狀態。
 - **Secrets / 環境變數命名固定**：`DISCORD_WEBHOOK_URL_FOUNDATION` /
   `DISCORD_WEBHOOK_URL_INTERVIEW_READY` / `DISCORD_WEBHOOK_URL_INTERVIEW_MASTERY`
@@ -260,4 +270,4 @@ spec §20.3 Stage 1）。大綱凍結後，Skeleton、全文、課表 MUST 全�
   本憲章原則並記錄違反與正當化理由（無法正當化者退回設計）；`/speckit-analyze` MUST
   將憲章衝突列為 CRITICAL。程式碼審查與驗收 MUST 確認未違反任一 MUST / MUST NOT。
 
-**Version**: 1.2.0 | **Ratified**: 2026-07-19 | **Last Amended**: 2026-08-29
+**Version**: 1.2.1 | **Ratified**: 2026-07-19 | **Last Amended**: 2026-12-26
