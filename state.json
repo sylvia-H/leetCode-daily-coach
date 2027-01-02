@@ -1,8 +1,8 @@
 {
   "tracks": {
     "foundation": {
-      "currentSessionIndex": 152,
-      "lastPushAt": "2027-01-01T02:38:09.413Z",
+      "currentSessionIndex": 153,
+      "lastPushAt": "2027-01-02T02:37:08.381Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -83,13 +83,10 @@
         "stack-daily-temperatures",
         "stack-next-greater-element-ii",
         "stack-online-stock-span",
-        "stack-sum-of-subarray-minimums"
+        "stack-sum-of-subarray-minimums",
+        "stack-maximal-rectangle-foundation"
       ],
       "history": [
-        {
-          "sessionIndex": 122,
-          "pushedAt": "2026-12-02T17:22:09.439Z"
-        },
         {
           "sessionIndex": 123,
           "pushedAt": "2026-12-03T21:27:27.447Z",
@@ -220,12 +217,17 @@
         {
           "sessionIndex": 151,
           "pushedAt": "2027-01-01T02:38:09.413Z"
+        },
+        {
+          "sessionIndex": 152,
+          "pushedAt": "2027-01-02T02:37:08.381Z",
+          "conceptId": "stack-maximal-rectangle-foundation"
         }
       ]
     },
     "interviewReady": {
-      "currentSessionIndex": 152,
-      "lastPushAt": "2027-01-01T02:38:09.605Z",
+      "currentSessionIndex": 153,
+      "lastPushAt": "2027-01-02T02:37:08.515Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -329,14 +331,10 @@
         "linked-list-reversal-iterative",
         "linked-list-reversal-recursive",
         "linked-list-merge-two-sorted",
-        "linked-list-palindrome-check"
+        "linked-list-palindrome-check",
+        "tree-core-concept-introduction"
       ],
       "history": [
-        {
-          "sessionIndex": 122,
-          "pushedAt": "2026-12-02T17:22:09.671Z",
-          "conceptId": "queue-linked-list-implementation"
-        },
         {
           "sessionIndex": 123,
           "pushedAt": "2026-12-03T21:27:27.650Z"
@@ -471,12 +469,17 @@
           "sessionIndex": 151,
           "pushedAt": "2027-01-01T02:38:09.605Z",
           "conceptId": "linked-list-palindrome-check"
+        },
+        {
+          "sessionIndex": 152,
+          "pushedAt": "2027-01-02T02:37:08.515Z",
+          "conceptId": "tree-core-concept-introduction"
         }
       ]
     },
     "interviewMastery": {
-      "currentSessionIndex": 152,
-      "lastPushAt": "2027-01-01T02:38:09.723Z",
+      "currentSessionIndex": 153,
+      "lastPushAt": "2027-01-02T02:37:08.635Z",
       "completedConceptIds": [
         "computational-thinking-basics",
         "input-output-contract",
@@ -582,14 +585,10 @@
         "linked-list-merge-two-sorted",
         "linked-list-palindrome-check",
         "tree-core-concept-introduction",
-        "tree-binary-tree-node-representation"
+        "tree-binary-tree-node-representation",
+        "tree-dfs-preorder-traversal"
       ],
       "history": [
-        {
-          "sessionIndex": 122,
-          "pushedAt": "2026-12-02T17:22:09.913Z",
-          "conceptId": "queue-using-stacks"
-        },
         {
           "sessionIndex": 123,
           "pushedAt": "2026-12-03T21:27:27.910Z",
@@ -724,6 +723,11 @@
           "sessionIndex": 151,
           "pushedAt": "2027-01-01T02:38:09.723Z",
           "conceptId": "tree-binary-tree-node-representation"
+        },
+        {
+          "sessionIndex": 152,
+          "pushedAt": "2027-01-02T02:37:08.635Z",
+          "conceptId": "tree-dfs-preorder-traversal"
         }
       ]
     }
